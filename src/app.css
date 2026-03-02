@@ -1,0 +1,23 @@
+:root {
+  color-scheme: dark;
+  --text: #e2e8f0;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: linear-gradient(120deg, #020617, #0f172a);
+  color: var(--text);
+  min-height: 100vh;
+}
+button, .button {
+  background: #1d4ed8;
+  border: none;
+  color: #f8fafc;
+  padding: 0.55rem 0.85rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+button:hover, .button:hover { background: #2563eb; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }

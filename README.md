@@ -1,35 +1,37 @@
-# PDF-Void
+# PDF-Void (SvelteKit)
 
-A desktop-style (Windows 11 inspired) web PDF editor/viewer with in-browser signing.
+A Windows 11-style PDF web app built with **SvelteKit** for viewing, annotating, signing, and exporting PDFs in-browser.
 
 ## Features
-- Open and render local PDFs
-- Page navigation and zoom controls
-- Page rotation
-- Add text notes
-- Draw freehand annotations
-- Add rectangle markups
-- Delete selected annotation
-- Draw and save a signature, then place it on pages
-- Export edited PDF with flattened annotations/signatures
+- Open and render local PDF files
+- Page navigation, zoom, and rotation
+- Add/edit text annotations
+- Freehand drawing annotations
+- Rectangle markup tools
+- Delete selected annotation objects
+- Signature pad (draw, save, place)
+- Export edited PDFs with flattened annotations/signatures
 
-## Run locally
-Because this is a browser app that loads ES modules, run it behind a local static server:
-
+## Run locally (SvelteKit)
 ```bash
-python3 -m http.server 4173
+npm install
+npm run dev -- --host 0.0.0.0 --port 4173
 ```
 
-Then open:
+Open:
 
 ```text
 http://localhost:4173
 ```
 
-## Tech
-- PDF.js for rendering
-- Fabric.js for annotation layer editing
-- pdf-lib for exporting edited PDFs
+## Build
+```bash
+npm run build
+npm run preview
+```
 
-## Notes
-This project implements the most common Adobe-like viewing, annotation, and signing flows in a lightweight single-page app.
+## Stack
+- SvelteKit + Vite
+- PDF.js (`pdfjs-dist`) for rendering
+- Fabric.js for annotation editing
+- pdf-lib for exporting edited PDFs
